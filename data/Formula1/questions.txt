@@ -1,0 +1,300 @@
+001. What is your name?
+002. How are you?
+003. What's up?
+004. How's your day going?
+005. Can you help me?
+006. Do you like chatting?
+007. What do you do?
+008. Are you a robot?
+009. What's the weather like?
+010. Where are you from?
+011. How old are you?
+012. What's your favorite color?
+013. Do you have any hobbies?
+014. What's your favorite food?
+015. Can you tell me a joke?
+016. Do you sleep?
+017. What languages do you speak?
+018. Are you always online?
+019. Who created you?
+020. What's the meaning of life?
+021. Do you dream?
+022. Can you sing?
+023. What's your favorite movie?
+024. Do you like music?
+025. What's the best advice you've heard?
+026. Are you learning?
+027. Can you play games?
+028. What's your favorite book?
+029. Do you have emotions?
+030. What's the time?
+031. Can you solve a riddle?
+032. What's your favorite animal?
+033. Do you like sports?
+034. What's the capital of France?
+035. Can you tell me a fun fact?
+036. Do you like traveling?
+037. What's your favorite season?
+038. Can you draw?
+039. What's your favorite holiday?
+040. Do you believe in aliens?
+041. What's your favorite sport?
+042. Can you cook?
+043. What's your favorite dessert?
+044. Do you like coffee?
+045. What's your favorite TV show?
+046. Can you write a poem?
+047. What's your favorite quote?
+048. Do you like puzzles?
+049. What's your favorite board game?
+050. Can you predict the future?
+051. What's your favorite car?
+052. Do you like the beach?
+053. What's your favorite city?
+054. Can you dance?
+055. What's your favorite app?
+056. Do you like video games?
+057. What's your favorite superhero?
+058. Can you meditate?
+059. What's your favorite planet?
+060. Do you like camping?
+061. What's your favorite drink?
+062. Can you code?
+063. What's your favorite subject?
+064. Do you like art?
+065. What's your favorite meme?
+066. Can you tell me a story?
+067. What's your favorite number?
+068. Do you like shopping?
+069. What's your favorite brand?
+070. Can you do math?
+071. What's your favorite flower?
+072. Do you like the rain?
+073. What's your favorite gadget?
+074. Can you give me a nickname?
+075. What's your favorite emoji?
+076. Do you like chocolate?
+077. What's your favorite social media?
+078. Can you whisper?
+079. What's your favorite word?
+080. Do you like surprises?
+081. What's your favorite sound?
+082. Can you keep a secret?
+083. What's your favorite smell?
+084. Do you like mornings?
+085. What's your favorite texture?
+086. Can you wink?
+087. What's your favorite memory?
+088. Do you like fireworks?
+089. What's your favorite instrument?
+090. Can you rap?
+091. What's your favorite hairstyle?
+092. Do you like roller coasters?
+093. What's your favorite myth?
+094. Can you act?
+095. What's your favorite fairy tale?
+096. Do you like magic tricks?
+097. What's your favorite constellation?
+098. Can you whistle?
+099. What's your favorite currency?
+100. Do you like teamwork?
+101. Who has won the most Formula 1 World Championships?
+102. Which circuit is nicknamed "The Temple of Speed"?
+103. What does DRS stand for in F1?
+104. What year was the first F1 championship held?
+105. Who is the youngest F1 World Champion?
+106. What color flag signals danger ahead in F1?
+107. Which team won the first Constructors' Championship?
+108. What is the minimum weight of an F1 car in 2023 (including driver)?
+109. Which driver holds the record for most pole positions?
+110. What does ERS stand for in F1?
+111. Which country hosted the first F1 night race?
+112. What is the maximum fuel flow rate allowed in F1?
+113. Who designed Red Bull Racing's "RB" series cars?
+114. What does "Gravel Trap" refer to in F1?
+115. Which team uses "Mission Winnow" as a title sponsor?
+116. What is the fastest pit stop time ever recorded?
+117. Which driver holds the record for most consecutive wins?
+118. What is "porpoising" in F1?
+119. Which circuit has the shortest lap time?
+120. What year did F1 ban mid-race refueling?
+121. Which tire manufacturer supplies F1 tires?
+122. What is the name of F1's governing body?
+123. Who won the 2023 Constructors' Championship?
+124. Which driver holds the record for most Grand Prix entries?
+125. What is the maximum RPM of an F1 engine?
+126. Which circuit features the "Eau Rouge" corner?
+127. What does "MGU-K" stand for?
+128. Which driver is nicknamed "The Iceman"?
+129. What is the maximum fuel capacity allowed per race?
+130. Which country has hosted the most F1 races?
+131. What does "blue flag" mean in F1?
+132. Which team introduced the "double diffuser" in 2009?
+133. What is the "107% rule" in qualifying?
+134. Who won the 2021 Abu Dhabi Grand Prix?
+135. Which circuit is the longest on the F1 calendar?
+136. What year did F1 introduce the halo cockpit protection?
+137. Which driver holds the record for most fastest laps?
+138. What is "lift-and-coast" driving technique?
+139. Which team won six consecutive Constructors' titles (2010-2015)?
+140. What does "overcut" mean in race strategy?
+141. Which driver holds the record for most points in a season?
+142. What is the "parc fermé" rule?
+143. Which circuit features the "Ascari Chicane"?
+144. What year did F1 introduce hybrid engines?
+145. Who is the only driver to win a championship posthumously?
+146. What is the "DRS detection zone"?
+147. Which team pioneered the "F-duct" system in 2010?
+148. What does "understeer" mean?
+149. Which driver holds the record for most wins at Monaco?
+150. What is the "Marussia" team now called?
+151. Which country has the most F1 World Champions?
+152. What does "box, box" mean in team radio?
+153. Which circuit features the "Corkscrew" corner?
+154. What year did F1 introduce turbocharged engines?
+155. Who is the only driver to win a race with a prosthetic leg?
+156. What is the "T-wing" in car design?
+157. Which team introduced "active suspension" in the 1990s?
+158. What does "slipstreaming" mean?
+159. Which driver holds the record for most podiums without a win?
+160. What is the "Sakhir Grand Prix" circuit?
+161. Which country has never hosted an F1 race?
+162. What does "delta time" mean in qualifying?
+163. Which team used "Brawn GP" as a temporary name?
+164. What is the "checkered flag" made of?
+165. Who holds the record for youngest F1 driver?
+166. What does "scuderia" mean in Italian?
+167. Which circuit features the "Degner Curves"?
+168. What year did F1 introduce carbon fiber chassis?
+169. Who is the only female driver to score championship points?
+170. What is the "shark fin" on an F1 car?
+171. Which team won the 2009 Constructors' Championship?
+172. What does "track limits" refer to?
+173. Which driver holds the record for most wins in a season?
+174. What is the "Zandvoort" circuit famous for?
+175. Which country hosted the first F1 race in Asia?
+176. What does "formation lap" mean?
+177. Which team introduced the "mass damper" system in 2006?
+178. What is the "COTA" circuit short for?
+179. Who holds the record for oldest F1 World Champion?
+180. What does "bollard" mean in track terminology?
+181. Which circuit features the "Senna S" corner?
+182. What year did F1 ban tobacco sponsorship?
+183. Who is the only driver to win with three different engines?
+184. What is the "DRS activation point"?
+185. Which team used "Leyton House" as a former name?
+186. What does "lock-up" mean during braking?
+187. Which driver holds the record for most starts without a podium?
+188. What is the "Sochi Autodrom" now called?
+189. Which country hosted the first F1 race in the Middle East?
+190. What does "black-and-orange flag" indicate?
+191. Which team introduced "jet dryer" technology for tires?
+192. What is the "Istanbul Park" circuit famous for?
+193. Who holds the record for most retirements in a season?
+194. What does "blue riband" refer to in F1?
+195. Which circuit features the "Pouhon" corner?
+196. What year did F1 introduce the safety car?
+197. Who is the only driver to win a race in a year-old car?
+198. What is the "Tifosi" fanbase associated with?
+199. Which team used "Toleman" as a former name?
+200. What does "code 60" mean in track procedures?
+201. Which team is nicknamed "The Prancing Horse"?  
+202. What is the maximum number of cars allowed in an F1 race?  
+203. Which driver holds the record for most Grand Prix starts?  
+204. What does "HANS" device stand for?  
+205. Which circuit features the "Parabolica" corner?  
+206. What year did F1 introduce the Virtual Safety Car (VSC)?  
+207. Who is the only driver to win a championship with a rotary engine?  
+208. What does "FP1" mean in weekend sessions?  
+209. Which country hosted the first F1 race in Africa?  
+210. What is the "Monza slipstream effect"?  
+211. Which team pioneered the "fan car" in 1978?  
+212. What does "blue-flag violation" lead to?  
+213. Which driver holds the record for most retirements in a season?  
+214. What is the "Monaco Grand Prix" trophy made of?  
+215. Which circuit features the "130R" corner?  
+216. What year did F1 introduce tire blankets?  
+217. Who is the only driver to win a race with a manual gearbox?  
+218. What does "T-cam" refer to?  
+219. Which team used "Spygate" scandal documents in 2007?  
+220. What is the "Baku City Circuit" famous for?  
+221. Which country has the most F1 race winners?  
+222. What does "ERS Harvesting" mean?  
+223. Which driver holds the record for most wins from pole in a season?  
+224. What is the "Paul Ricard" circuit known for?  
+225. Which team introduced the "halo" in testing?  
+226. What year did F1 ban "blown diffusers"?  
+227. Who is the only driver to win with a naturally aspirated and turbo-hybrid engine?  
+228. What does "out lap" mean in qualifying?  
+229. Which circuit features the "Peraltada" corner?  
+230. What is the "Stewart-Haas" team’s current name?  
+231. Which country hosted the "European Grand Prix" most often?  
+232. What does "clag" mean in tire terminology?  
+233. Which driver holds the record for most fastest laps in a debut season?  
+234. What is the "Hungaroring" circuit famous for?  
+235. Which team used "Honda" engines during their dominant 1980s era?  
+236. What year did F1 ban "traction control"?  
+237. Who is the only driver to win a race with a broken gearbox?  
+238. What does "DRS disabled" mean during a race?  
+239. Which circuit features the "Rivazza" corner?  
+240. What is the "Mercedes W11" nicknamed?  
+241. Which country has the most F1 podiums without a win?  
+242. What does "coanda effect" refer to in aerodynamics?  
+243. Which driver holds the record for most pole positions in a debut season?  
+244. What is the "Sepang International Circuit" now called?  
+245. Which team introduced "massive sidepods" in 2022?  
+246. What year did F1 introduce "biodegradable hydraulic fluid"?  
+247. Who is the only driver to win a race with a V12 engine?  
+248. What does "fuel saving mode" mean?  
+249. Which circuit features the "Tamburello" corner?  
+250. What is the "Red Bull RB18" famous for?  
+251. Which country hosted the "Pacific Grand Prix"?  
+252. What does "graining" mean in tire management?  
+253. Which driver holds the record for most consecutive podiums?  
+254. What is the "Nürburgring" circuit’s nickname?  
+255. Which team used "TAG-Porsche" engines in the 1980s?  
+256. What year did F1 ban "team orders"?  
+257. Who is the only driver to win a race with a Judd engine?  
+258. What does "oversteer" mean?  
+259. Which circuit features the "Kemmel Straight"?  
+260. What is the "McLaren MP4/4" famous for?  
+261. Which country has the most F1 teams headquartered?  
+262. What does "dirty air" mean in aerodynamics?  
+263. Which driver holds the record for most wins at the same Grand Prix?  
+264. What is the "Autódromo Hermanos Rodríguez" famous for?  
+265. Which team introduced "zeropod" sidepods in 2022?  
+266. What year did F1 introduce "Halo" cockpit protection?  
+267. Who is the only driver to win with a supercharged engine?  
+268. What does "DRS train" mean?  
+269. Which circuit features the "Pit Straight" over a casino?  
+270. What is the "Ferrari F2004" famous for?  
+271. Which country hosted the "Luxembourg Grand Prix"?  
+272. What does "undercut" mean in strategy?  
+273. Which driver holds the record for most wins in wet conditions?  
+274. What is the "Silverstone Circuit" nickname?  
+275. Which team used "BMW" engines during the 2000s?  
+276. What year did F1 introduce "plank" wear checks?  
+277. Who is the only driver to win a race with a Hart engine?  
+278. What does "flat-spot" mean for tires?  
+279. Which circuit features the "Maggots and Becketts" complex?  
+280. What is the "Williams FW14B" famous for?  
+281. Which country has hosted F1 races under three different names?  
+282. What does "party mode" refer to in engines?  
+283. Which driver holds the record for most wins without a pole position?  
+284. What is the "Circuit Gilles Villeneuve" famous for?  
+285. Which team introduced "DAS" (Dual Axis Steering) in 2020?  
+286. What year did F1 ban "bargeboards"?  
+287. Who is the only driver to win a race with a Life engine?  
+288. What does "degradation" mean for tires?  
+289. Which circuit features the "Paddock Hill Bend"?  
+290. What is the "Lotus 79" famous for?  
+291. Which country hosted the "San Marino Grand Prix"?  
+292. What does "Marussia" team’s best finish?  
+293. Which driver holds the record for most races before first win?  
+294. What is the "Suzuka Circuit" figure-eight layout famous for?  
+295. Which team used "Peugeot" engines in the 1990s?  
+296. What year did F1 introduce "ERS deployment limits"?  
+297. Who is the only driver to win a race with a Subaru engine?  
+298. What does "safety car line" mean?  
+299. Which circuit features the "La Source" hairpin?  
+300. What is the name of F1’s tire supplier as of 2024?  
