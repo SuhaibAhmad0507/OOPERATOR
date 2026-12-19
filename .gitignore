@@ -1,0 +1,16 @@
+# Compiled files
+*.exe
+*.o
+*.obj
+*.dll
+
+# IDE layout files
+*.layout
+
+# Temporary files
+*.bak
+*.tmp
+
+# Windows files
+Thumbs.db
+Desktop.ini

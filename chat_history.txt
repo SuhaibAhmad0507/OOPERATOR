@@ -1,0 +1,43 @@
+User: User
+You: What is your name?
+OOPERATOR: I am OOPERATOR, your chatbot assistant.
+You: your name
+OOPERATOR: I am OOPERATOR, your chatbot assistant.
+You: name
+OOPERATOR: I am OOPERATOR, your chatbot assistant.
+You: class
+OOPERATOR: A class is a blueprint for creating objects in C++.
+=== End session ===
+
+User: User
+=== End session ===
+
+User: Suhaib
+You: how are you
+OOPERATOR: I'm just a bunch of code, but I'm functioning properly!
+You: how are you
+OOPERATOR: I'm just a bunch of code, but I'm functioning properly!
+You: what is oop
+OOPERATOR: `for (auto& element : container) { ... }`.
+You: what is object oriented programming
+OOPERATOR: OOP is a programming paradigm based on objects containing both data and methods.
+You: what is object based programming
+OOPERATOR: OOP is a programming paradigm based on objects containing both data and methods.
+=== End session ===
+
+User: Suhaib
+You: sanga ye?
+Learned: Khair dy
+You: sanga ye
+OOPERATOR: Khair dy
+=== End session ===
+
+User: User
+You: What is a vector clock?
+OOPERATOR: Mechanism for tracking causal relationships in distributed systems.
+You: What is a logical clock?
+OOPERATOR: Counter tracking order of events in distributed systems.
+You: What is std::async?
+OOPERATOR: Runs function asynchronously and returns future.
+=== End session ===
+

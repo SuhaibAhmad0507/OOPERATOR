@@ -1,0 +1,500 @@
+001. What is your name?
+002. How are you?
+003. What's up?
+004. How's your day going?
+005. Can you help me?
+006. Do you like chatting?
+007. What do you do?
+008. Are you a robot?
+009. What's the weather like?
+010. Where are you from?
+011. How old are you?
+012. What's your favorite color?
+013. Do you have any hobbies?
+014. What's your favorite food?
+015. Can you tell me a joke?
+016. Do you sleep?
+017. What languages do you speak?
+018. Are you always online?
+019. Who created you?
+020. What's the meaning of life?
+021. Do you dream?
+022. Can you sing?
+023. What's your favorite movie?
+024. Do you like music?
+025. What's the best advice you've heard?
+026. Are you learning?
+027. Can you play games?
+028. What's your favorite book?
+029. Do you have emotions?
+030. What's the time?
+031. Can you solve a riddle?
+032. What's your favorite animal?
+033. Do you like sports?
+034. What's the capital of France?
+035. Can you tell me a fun fact?
+036. Do you like traveling?
+037. What's your favorite season?
+038. Can you draw?
+039. What's your favorite holiday?
+040. Do you believe in aliens?
+041. What's your favorite sport?
+042. Can you cook?
+043. What's your favorite dessert?
+044. Do you like coffee?
+045. What's your favorite TV show?
+046. Can you write a poem?
+047. What's your favorite quote?
+048. Do you like puzzles?
+049. What's your favorite board game?
+050. Can you predict the future?
+051. What's your favorite car?
+052. Do you like the beach?
+053. What's your favorite city?
+054. Can you dance?
+055. What's your favorite app?
+056. Do you like video games?
+057. What's your favorite superhero?
+058. Can you meditate?
+059. What's your favorite planet?
+060. Do you like camping?
+061. What's your favorite drink?
+062. Can you code?
+063. What's your favorite subject?
+064. Do you like art?
+065. What's your favorite meme?
+066. Can you tell me a story?
+067. What's your favorite number?
+068. Do you like shopping?
+069. What's your favorite brand?
+070. Can you do math?
+071. What's your favorite flower?
+072. Do you like the rain?
+073. What's your favorite gadget?
+074. Can you give me a nickname?
+075. What's your favorite emoji?
+076. Do you like chocolate?
+077. What's your favorite social media?
+078. Can you whisper?
+079. What's your favorite word?
+080. Do you like surprises?
+081. What's your favorite sound?
+082. Can you keep a secret?
+083. What's your favorite smell?
+084. Do you like mornings?
+085. What's your favorite texture?
+086. Can you wink?
+087. What's your favorite memory?
+088. Do you like fireworks?
+089. What's your favorite instrument?
+090. Can you rap?
+091. What's your favorite hairstyle?
+092. Do you like roller coasters?
+093. What's your favorite myth?
+094. Can you act?
+095. What's your favorite fairy tale?
+096. Do you like magic tricks?
+097. What's your favorite constellation?
+098. Can you whistle?
+099. What's your favorite currency?
+100. Do you like teamwork?
+101. What is Object-Oriented Programming?
+102. What are the four pillars of OOP?
+103. What is a class in C++?
+104. What is an object in C++?
+105. How do you define a class in C++?
+106. How do you create an object in C++?
+107. What is encapsulation?
+108. What is abstraction?
+109. What is inheritance?
+110. What is polymorphism?
+111. What is a constructor?
+112. What is a destructor?
+113. What is the difference between a class and a struct in C++?
+114. What is an access specifier?
+115. What are the access modifiers in C++?
+116. What is the difference between public, private, and protected?
+117. What is a member function?
+118. What is a data member?
+119. What is this pointer in C++?
+120. How do you initialize class members in C++?
+121. What is a default constructor?
+122. What is a parameterized constructor?
+123. What is a copy constructor?
+124. What is the syntax for defining a constructor?
+125. Can a constructor be private?
+126. What is constructor overloading?
+127. What is the order of constructor calls in inheritance?
+128. What is a destructor used for?
+129. Can a destructor be overloaded?
+130. When is a destructor called automatically?
+131. What is single inheritance?
+132. What is multiple inheritance?
+133. What is multilevel inheritance?
+134. What is hierarchical inheritance?
+135. What is hybrid inheritance?
+136. What is the syntax for inheritance in C++?
+137. What is the difference between public, private, and protected inheritance?
+138. What is virtual inheritance?
+139. What is the diamond problem in inheritance?
+140. How do you solve the diamond problem?
+141. What is compile-time polymorphism?
+142. What is runtime polymorphism?
+143. What is function overloading?
+144. What is operator overloading?
+145. What is function overriding?
+146. What is a virtual function?
+147. What is a pure virtual function?
+148. What is an abstract class?
+149. What is the difference between early binding and late binding?
+150. What is the override keyword in C++?
+151. How is encapsulation achieved in C++?
+152. What are getters and setters?
+153. Why is encapsulation important?
+154. What is data hiding?
+155. How does abstraction differ from encapsulation?
+156. What is an interface in C++?
+157. Can we create an instance of an abstract class?
+158. How do you achieve abstraction in C++?
+159. What is a friend function?
+160. What is a friend class?
+161. What is a static member variable?
+162. What is a static member function?
+163. Can a static function access non-static members?
+164. What is a const member function?
+165. What is an inline function?
+166. What is a namespace in C++?
+167. What is operator overloading?
+168. How do you overload the << operator?
+169. What is a smart pointer?
+170. What is the difference between new and malloc()?
+171. What is a virtual destructor?
+172. When should you use a virtual destructor?
+173. What is the difference between deep copy and shallow copy?
+174. How do you implement a deep copy in C++?
+175. What is the Rule of Three in C++?
+176. What is the Rule of Five in C++?
+177. What is move semantics in C++?
+178. What is an rvalue reference?
+179. What is std::move?
+180. What is a lambda function in C++?
+181. How do you capture variables in a lambda?
+182. What is a functor in C++?
+183. What is the difference between a lambda and a functor?
+184. What is RAII in C++?
+185. How does RAII help in resource management?
+186. What is a singleton class?
+187. How do you implement a singleton in C++?
+188. What is the CRTP (Curiously Recurring Template Pattern)?
+189. What is a template class?
+190. How do you define a template function?
+191. What is template specialization?
+192. What is partial template specialization?
+193. What is SFINAE in C++?
+194. What is constexpr in C++?
+195. What is the difference between const and constexpr?
+196. What is typeid in C++?
+197. What is dynamic_cast in C++?
+198. When should you use dynamic_cast?
+199. What is static_cast in C++?
+200. What is reinterpret_cast in C++?
+201. What is const_cast in C++?
+202. What is the difference between static_cast and dynamic_cast?
+203. What is an exception in C++?
+204. How do you handle exceptions in C++?
+205. What is the try-catch block?
+206. What is noexcept in C++?
+207. What is stack unwinding?
+208. What is an exception-safe code?
+209. What is the difference between throw by value and throw by reference?
+210. What is std::exception?
+211. What is a custom exception class?
+212. How do you create a custom exception?
+213. What is the difference between error codes and exceptions?
+214. What is a virtual table (vtable)?
+215. How does dynamic polymorphism work in C++?
+216. What is the size of an empty class in C++?
+217. What is the difference between struct and class in C++?
+218. What is an anonymous class?
+219. What is a nested class?
+220. How do you access a nested class?
+221. What is a local class?
+222. What is a forward declaration?
+223. Why use forward declarations?
+224. What is an incomplete type?
+225. What is the PIMPL idiom?
+226. How does PIMPL improve compilation time?
+227. What is an aggregate in C++?
+228. What is a trivial class?
+229. What is a standard-layout class?
+230. What is a POD (Plain Old Data) type?
+231. What is the difference between malloc and new?
+232. What is placement new?
+233. How do you call a destructor explicitly?
+234. What is object slicing?
+235. How can you prevent object slicing?
+236. What is the volatile keyword in C++?
+237. What is mutable in C++?
+238. When should you use mutable?
+239. What is an explicit constructor?
+240. What is the purpose of the explicit keyword?
+241. What is a conversion constructor?
+242. What is a delegating constructor?
+243. What is an inherited constructor?
+244. What is the final keyword in C++?
+245. What is the override keyword in C++?
+246. What is the difference between override and final?
+247. What is a defaulted function?
+248. What is a deleted function?
+249. How do you declare a deleted function?
+250. What is the purpose of =default?
+251. What is the purpose of =delete?
+252. What is a user-defined literal?
+253. How do you define a user-defined literal?
+254. What is a variadic template?
+255. How do you use variadic templates?
+256. What is fold expression in C++?
+257. What is std::tuple?
+258. How do you access elements in a tuple?
+259. What is std::pair?
+260. What is the difference between tuple and pair?
+261. What is std::any?
+262. What is std::variant?
+263. What is std::optional?
+264. What is the difference between any, variant, and optional?
+265. What is a type trait?
+266. What is std::enable_if?
+267. What is std::is_same?
+268. What is std::decay?
+269. What is std::remove_reference?
+270. What is std::conditional?
+271. What is a concept in C++20?
+272. What is the difference between a concept and SFINAE?
+273. What is a requires clause?
+274. What is a coroutine in C++20?
+275. What is std::generator?
+276. What is a range-based for loop?
+277. How does a range-based for loop work?
+278. What is std::initializer_list?
+279. What is a designated initializer?
+280. What is a structured binding?
+281. How do you use structured bindings?
+282. What is the spaceship operator (<=>)?
+283. What is the difference between == and <=>?
+284. What is a module in C++20?
+285. What are the advantages of modules over headers?
+286. What is a contract in C++?
+287. What is [[nodiscard]]?
+288. What is [[likely]] and [[unlikely]]?
+289. What is [[no_unique_address]]?
+290. What is a consteval function?
+291. What is the difference between constexpr and consteval?
+292. What is a reflection in C++?
+293. What is metaclass in C++?
+294. What is static reflection?
+295. What is dynamic reflection?
+296. What is a mixin class?
+297. How do you implement a mixin?
+298. What is policy-based design?
+299. What is the difference between composition and inheritance?
+300. What is the Liskov Substitution Principle?
+301. What is the Open/Closed Principle?
+302. What is the Dependency Inversion Principle?
+303. What is the Interface Segregation Principle?
+304. What is the Single Responsibility Principle?
+305. What is SOLID in OOP?
+306. What is the Law of Demeter?
+307. What is an adapter pattern?
+308. What is a factory pattern?
+309. What is a singleton pattern?
+310. What is an observer pattern?
+311. What is a decorator pattern?
+312. What is a strategy pattern?
+313. What is a command pattern?
+314. What is a proxy pattern?
+315. What is a bridge pattern?
+316. What is a composite pattern?
+317. What is a flyweight pattern?
+318. What is a visitor pattern?
+319. What is a state pattern?
+320. What is a template method pattern?
+321. What is a mediator pattern?
+322. What is a memento pattern?
+323. What is an iterator pattern?
+324. What is a prototype pattern?
+325. What is a builder pattern?
+326. What is dependency injection?
+327. What is inversion of control?
+328. What is a repository pattern?
+329. What is a unit of work pattern?
+330. What is a facade pattern?
+331. What is a null object pattern?
+332. What is a chain of responsibility pattern?
+333. What is a fluent interface?
+334. What is a monad in C++?
+335. What is a CRTP-based mixin?
+336. What is type erasure?
+337. How is type erasure implemented in C++?
+338. What is std::function?
+339. What is std::bind?
+340. What is a functor object?
+341. What is a predicate in C++?
+342. What is a unary predicate?
+343. What is a binary predicate?
+344. What is a comparator function?
+345. What is a hash function?
+346. What is std::hash?
+347. What is a custom hash function?
+348. What is a memory pool?
+349. What is an object pool?
+350. What is a slab allocator?
+351. What is a memory arena?
+352. What is garbage collection in C++?
+353. Does C++ have built-in garbage collection?
+354. What is a smart pointer?
+355. What is std::unique_ptr?
+356. What is std::shared_ptr?
+357. What is std::weak_ptr?
+358. What is a circular reference?
+359. How do you break a circular reference?
+360. What is make_shared?
+361. What is make_unique?
+362. What is the difference between new and make_unique?
+363. What is a custom deleter in smart pointers?
+364. What is std::auto_ptr?
+365. Why is std::auto_ptr deprecated?
+366. What is a scoped pointer?
+367. What is intrusive_ptr?
+368. What is observer_ptr?
+369. What is a stack-only object?
+370. What is a heap-only object?
+371. How do you enforce stack-only objects?
+372. How do you enforce heap-only objects?
+373. What is a move-only type?
+374. What is a non-copyable type?
+375. How do you make a class non-copyable?
+376. What is a deleted copy constructor?
+377. What is a deleted assignment operator?
+378. What is a defaulted move constructor?
+379. What is a defaulted move assignment?
+380. What is the rule of zero?
+381. What is the rule of three?
+382. What is the rule of five?
+383. What is the rule of all or nothing?
+384. What is a strong exception guarantee?
+385. What is a basic exception guarantee?
+386. What is a no-throw guarantee?
+387. What is noexcept(true)?
+388. What is noexcept(false)?
+389. What is a noexcept specifier?
+390. What is a noexcept operator?
+391. What is a transaction-safe function?
+392. What is transactional memory?
+393. What is lock-free programming?
+394. What is wait-free programming?
+395. What is a memory model in C++?
+396. What is sequential consistency?
+397. What is acquire-release semantics?
+398. What is relaxed memory ordering?
+399. What is std::atomic?
+400. What is a memory barrier?
+401. What is a cache line?
+402. What is false sharing?
+403. How do you prevent false sharing?
+404. What is std::memory_order?
+405. What is a spinlock?
+406. What is a mutex?
+407. What is a recursive mutex?
+408. What is a shared mutex?
+409. What is a condition variable?
+410. What is a semaphore?
+411. What is a future and promise?
+412. What is std::async?
+413. What is std::packaged_task?
+414. What is std::promise?
+415. What is std::future?
+416. What is std::shared_future?
+417. What is a thread-local storage?
+418. What is the thread_local keyword?
+419. What is a thread pool?
+420. What is a fiber?
+421. What is a coroutine?
+422. What is a generator coroutine?
+423. What is an awaitable coroutine?
+424. What is a stackful coroutine?
+425. What is a stackless coroutine?
+426. What is a continuation?
+427. What is a scheduler?
+428. What is an event loop?
+429. What is a reactor pattern?
+430. What is a proactor pattern?
+431. What is an active object?
+432. What is a monitor object?
+433. What is a guarded suspension?
+434. What is a read-write lock?
+435. What is a double-checked locking?
+436. What is a hazard pointer?
+437. What is an RCU (Read-Copy-Update)?
+438. What is a concurrent queue?
+439. What is a blocking queue?
+440. What is a lock-free queue?
+441. What is a wait-free queue?
+442. What is a concurrent stack?
+443. What is a lock-free stack?
+444. What is a concurrent hash map?
+445. What is a lock-free hash map?
+446. What is a B-tree?
+447. What is a concurrent B-tree?
+448. What is a skip list?
+449. What is a concurrent skip list?
+450. What is a work-stealing algorithm?
+451. What is a fork-join model?
+452. What is a map-reduce model?
+453. What is a data parallelism?
+454. What is a task parallelism?
+455. What is a pipeline parallelism?
+456. What is a speculative execution?
+457. What is a transactional memory?
+458. What is a software transactional memory?
+459. What is a hardware transactional memory?
+460. What is a compare-and-swap (CAS)?
+461. What is an atomic compare-and-exchange?
+462. What is a fetch-and-add?
+463. What is a test-and-set?
+464. What is a Dekker's algorithm?
+465. What is a Peterson's algorithm?
+466. What is a Lamport's bakery algorithm?
+467. What is a consensus algorithm?
+468. What is Paxos?
+469. What is Raft?
+470. What is a vector clock?
+471. What is a logical clock?
+472. What is a happens-before relation?
+473. What is a memory fence?
+474. What is a compiler barrier?
+475. What is a CPU barrier?
+476. What is a cache coherence?
+477. What is MESI protocol?
+478. What is MOESI protocol?
+479. What is a false dependency?
+480. What is a true dependency?
+481. What is an anti-dependency?
+482. What is an output dependency?
+483. What is a register renaming?
+484. What is a superscalar processor?
+485. What is an out-of-order execution?
+486. What is a branch prediction?
+487. What is a speculative branch?
+488. What is a misprediction penalty?
+489. What is a pipeline stall?
+490. What is a cache miss?
+491. What is a TLB miss?
+492. What is a page fault?
+493. What is a context switch?
+494. What is a system call?
+495. What is a kernel mode?
+496. What is a user mode?
+497. What is a system interrupt?
+498. What is a DMA (Direct Memory Access)?
+499. What is a memory-mapped I/O?
+500. What is a port-mapped I/O?
