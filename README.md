@@ -1,125 +1,115 @@
 # OOPERATOR – Your C++ Chatbot Assistant
 
-OOPERATOR is a console-based chatbot developed in C++ as an Object-Oriented Programming semester project. It provides a simple interactive conversation experience through a locally maintained question-and-answer knowledge base.
+OOPERATOR is a console-based chatbot developed in C++ using Object-Oriented Programming (OOP) concepts. It interacts with users, responds to questions using a predefined knowledge base, and can learn new question-and-answer pairs during conversations.
 
-Unlike conventional chatbots that depend on external AI services, OOPERATOR uses a keyword-based matching algorithm and allows users to expand its knowledge by teaching it new responses.
+The project also includes two knowledge bases: **General OOP** and **Formula 1**.
 
 ## Features
 
-- **User Management:** Create accounts, log in, or continue as a guest.
-- **Password Authentication:** Validate usernames and passwords using locally stored records.
-- **Question Matching:** Identify relevant questions using keyword-based matching and percentage scoring.
-- **Confidence-Based Responses:** Automatically respond to high-confidence matches and request confirmation for moderately confident matches.
-- **Interactive Learning:** Teach OOPERATOR new questions and answers when it cannot find a suitable response.
-- **Persistent Knowledge Base:** Store learned questions and answers in text files.
-- **Chat History:** Maintain conversation records across sessions.
-- **Custom Exit Commands:** Support multiple predefined commands to end conversations.
+- User registration and login.
+- Guest access.
+- Question-and-answer matching using text similarity.
+- Responses based on predefined matching thresholds.
+- Ability to teach the chatbot new questions and answers.
+- Conversation history storage.
+- Two interchangeable knowledge bases:
+  - General OOP
+  - Formula 1
 
 ## Technologies Used
 
 - C++
-- Object-Oriented Programming (OOP)
-- Standard Template Library (STL)
+- Object-Oriented Programming
 - File Handling
-- String Processing
-- Dev-C++ IDE
-
-## How It Works
-
-OOPERATOR maintains its knowledge using two primary files:
-
-- `questions.txt` – Stores questions.
-- `answers.txt` – Stores corresponding answers.
-
-When a user enters a question, OOPERATOR tokenizes the input, compares its words against the stored questions, and calculates a matching percentage.
-
-Based on the matching score:
-
-| Match Score | Behaviour |
-|---|---|
-| 80% or higher | Automatically provides the corresponding answer. |
-| 70%–79% | Asks the user to confirm the suggested question. |
-| Below 70% | Offers the user an opportunity to teach it a new response. |
-
-Newly learned questions and answers are appended to the respective files and added to the current session's knowledge base.
-
-## Object-Oriented Programming Concepts
-
-The project demonstrates several OOP concepts:
-
-- **Classes and Objects:** Implementation through `User` and `Chat` classes.
-- **Encapsulation:** User information and chatbot functionality are organized within classes.
-- **Constructors:** Different constructors support guest access, existing users, and new account creation.
-- **Function Overloading:** The `checkUser()` function supports different user-validation operations.
-- **Object Interaction:** The `Chat` class interacts with the `User` class through object pointers.
+- Standard Template Library (STL)
 
 ## Project Structure
 
 ```text
 OOPERATOR/
-│
 ├── main.cpp
 ├── Chat.h
 ├── User.h
 ├── OOPERATOR.dev
 ├── Makefile.win
-│
 ├── questions.txt
 ├── answers.txt
 ├── users.txt
 ├── chat_history.txt
-│
-└── OOPERATOR (Formula1-version)/
-    └── Previous project version
+├── README.md
+├── .gitignore
+└── data/
+    ├── OOP/
+    │   ├── questions.txt
+    │   └── answers.txt
+    └── Formula1/
+        ├── questions.txt
+        └── answers.txt
 ```
 
-## Installation and Execution
+## Knowledge Bases
 
-1. Clone this repository:
+OOPERATOR uses separate question-and-answer files for different topics. The application reads `questions.txt` and `answers.txt` from its root directory.
 
-   ```bash
-   git clone https://github.com/SuhaibAhmad0507/OOPERATOR.git
-   ```
+To switch between knowledge bases:
 
-2. Open the project directory.
+1. Open the `data` folder.
+2. Choose either `OOP` or `Formula1`.
+3. Copy both `questions.txt` and `answers.txt` from the selected folder.
+4. Paste them into the main OOPERATOR directory, replacing the existing files.
+5. Run the application.
 
-3. Open `OOPERATOR.dev` using Dev-C++.
+**Note:** The source code is shared by both knowledge bases. No code modification is required when switching topics.
 
-4. Compile and run the project.
+## How It Works
 
-5. Make sure the required text files are available in the program's working directory.
+OOPERATOR compares the words in a user's input with stored questions and calculates a matching score.
 
-**Note:** This project was developed for Windows using Dev-C++.
+Depending on the score, it can:
+
+- Provide an answer when the match is sufficiently high.
+- Ask the user to confirm a possible match.
+- Offer to learn a new question when no suitable match is found.
+
+Newly learned questions and answers are saved to the corresponding text files.
 
 ## Data Storage
 
-OOPERATOR uses local text files for data persistence:
+The application uses text files for storing information:
 
 | File | Purpose |
 |---|---|
-| `questions.txt` | Stored questions |
-| `answers.txt` | Corresponding answers |
-| `users.txt` | User account records |
-| `chat_history.txt` | Conversation history |
+| `questions.txt` | Stores chatbot questions |
+| `answers.txt` | Stores corresponding answers |
+| `users.txt` | Stores user account information |
+| `chat_history.txt` | Stores conversation history |
 
-Passwords in the current implementation are stored as plain text. This project is an educational demonstration, not a production authentication system.
+**Security note:** This is an educational project. User passwords are stored in plain text, so the current authentication system is not suitable for real-world use.
 
-## Future Improvements
+## Running the Project
 
-- Improve the question-matching algorithm.
-- Introduce better natural-language processing.
-- Implement secure password hashing.
-- Improve data validation and error handling.
-- Develop a graphical user interface.
-- Introduce more flexible knowledge management.
+1. Clone or download this repository.
+2. Open `OOPERATOR.dev` in Dev-C++.
+3. Ensure the required text files are present in the project root.
+4. Compile and run the project.
+
+## Learning Objectives
+
+This project demonstrates practical implementation of:
+
+- Classes and objects
+- Encapsulation
+- Constructors
+- Pointers
+- File handling
+- Vectors and strings
+- Basic text processing
+- Modular C++ programming
 
 ## Project Information
 
-**Project:** OOPERATOR – Your C++ Chatbot Assistant  
+**Project:** OOPERATOR – C++ Chatbot Assistant  
 **Language:** C++  
-**Category:** Object-Oriented Programming  
-**Environment:** Dev-C++
+**Project Type:** Object-Oriented Programming Semester Project
 
----
-
-Developed as an academic semester project.
+Developed as an academic project to practice C++ programming and Object-Oriented Programming concepts.
